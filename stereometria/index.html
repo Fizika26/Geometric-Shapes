@@ -554,6 +554,8 @@ svg .ln{stroke:var(--pen)} svg .pt{fill:var(--pen)} svg .lb{fill:var(--pen)}
 svg .ac{stroke:var(--margin)}
 svg .lbo{fill:var(--margin)}
 .replay{border:1.5px solid var(--pen);color:var(--pen)}
+.fig.anim-host,.case .anim-host{padding-top:38px}
+.case .anim-host{padding-top:30px}
 
 /* controls */
 .btn{font-family:var(--body);font-weight:800;font-size:.95rem;color:var(--pen);background:#fff;border:2px solid var(--pen);border-radius:255px 15px 225px 15px/15px 225px 15px 255px;padding:11px 18px;box-shadow:none}
@@ -656,7 +658,7 @@ html{overflow-x:clip}
       <div class="item"><div><span class="tag t-def">Определение</span><p><b>Параллельные прямые</b> — две прямые в пространстве, которые <em>лежат в одной плоскости</em> и не пересекаются.</p></div><figure class="fig" data-fig="parallel"></figure></div>
       <div class="item"><div><span class="tag t-def">Определение</span><p><b>Скрещивающиеся прямые</b> — две прямые, которые <em>не лежат в одной плоскости</em>.</p><p style="margin-top:12px"><span class="tag t-sign">Признак</span></p><p>Если одна прямая лежит в плоскости, а другая пересекает эту плоскость в точке, <em>не лежащей на первой прямой</em>, то эти прямые скрещивающиеся.</p></div><figure class="fig" data-fig="skew"></figure></div>
       <div class="item"><div><span class="tag t-def">Определение</span><p><b>Пересекающиеся прямые</b> — две различные прямые, которые <em>имеют общую точку</em> и лежат в одной плоскости.</p></div><figure class="fig" data-fig="inter"></figure></div>
-      <div class="item solo"><div><span class="tag t-def">Определение</span><p><b>Перпендикулярные прямые</b> в пространстве — две пересекающиеся или скрещивающиеся прямые, <em>угол между которыми равен 90°</em>. Обозначаются: a ⊥ b.</p></div></div>
+      <div class="item"><div><span class="tag t-def">Определение</span><p><b>Перпендикулярные прямые</b> в пространстве — две пересекающиеся или скрещивающиеся прямые, <em>угол между которыми равен 90°</em>. Обозначаются: a ⊥ b.</p></div><figure class="fig" data-fig="perp_lines"></figure></div>
     </div>
   </article>
 
@@ -674,17 +676,17 @@ html{overflow-x:clip}
     </div>
     <div class="sub">Параллельность прямой и плоскости</div>
     <div class="items">
-      <div class="item solo"><div><span class="tag t-def">Определение</span><p>Прямую и плоскость называют параллельными, если они <em>не имеют общих точек</em>.</p></div></div>
-      <div class="item solo"><div><span class="tag t-sign">Признак</span><p>Если прямая, не лежащая в данной плоскости, <em>параллельна какой-нибудь прямой, лежащей в этой плоскости</em>, то она параллельна данной плоскости.</p></div></div>
-      <div class="item solo"><div><span class="tag t-prop">Свойство 1</span><p>Если плоскость проходит через данную прямую, параллельную другой плоскости, и пересекает эту плоскость, то <em>линия пересечения плоскостей параллельна данной прямой</em>.</p></div></div>
-      <div class="item solo"><div><span class="tag t-prop">Свойство 2</span><p>Если одна из двух параллельных прямых параллельна данной плоскости, то другая прямая либо <em>также параллельна</em> данной плоскости, либо <em>лежит в этой плоскости</em>.</p></div></div>
+      <div class="item"><div><span class="tag t-def">Определение</span><p>Прямую и плоскость называют параллельными, если они <em>не имеют общих точек</em>.</p></div><figure class="fig" data-fig="lp_par"></figure></div>
+      <div class="item"><div><span class="tag t-sign">Признак</span><p>Если прямая, не лежащая в данной плоскости, <em>параллельна какой-нибудь прямой, лежащей в этой плоскости</em>, то она параллельна данной плоскости.</p></div><figure class="fig" data-fig="sign_lp"><figcaption>a ∥ b, b ⊂ α ⇒ a ∥ α</figcaption></figure></div>
+      <div class="item"><div><span class="tag t-prop">Свойство 1</span><p>Если плоскость проходит через данную прямую, параллельную другой плоскости, и пересекает эту плоскость, то <em>линия пересечения плоскостей параллельна данной прямой</em>.</p></div><figure class="fig" data-fig="prop1_lp"><figcaption>a ∥ α, a ⊂ β ⇒ b ∥ a</figcaption></figure></div>
+      <div class="item"><div><span class="tag t-prop">Свойство 2</span><p>Если одна из двух параллельных прямых параллельна данной плоскости, то другая прямая либо <em>также параллельна</em> данной плоскости, либо <em>лежит в этой плоскости</em>.</p></div><figure class="fig" data-fig="prop2_lp"></figure></div>
     </div>
     <div class="sub">Перпендикулярность прямой и плоскости</div>
     <div class="items">
-      <div class="item solo"><div><span class="tag t-def">Определение</span><p>Прямая перпендикулярна плоскости, если она перпендикулярна <em>к любой прямой</em>, лежащей в этой плоскости.</p></div></div>
-      <div class="item solo"><div><span class="tag t-sign">Признак</span><p>Если прямая перпендикулярна к <em>двум пересекающимся прямым</em>, лежащим в плоскости, то она перпендикулярна к этой плоскости.</p></div></div>
-      <div class="item solo"><div><span class="tag t-prop">Свойство 1</span><p>Если плоскость перпендикулярна одной из двух параллельных прямых, то она <em>перпендикулярна и другой</em>.</p></div></div>
-      <div class="item solo"><div><span class="tag t-prop">Свойство 2</span><p>Две прямые, перпендикулярные одной и той же плоскости, <em>параллельны</em>.</p></div></div>
+      <div class="item"><div><span class="tag t-def">Определение</span><p>Прямая перпендикулярна плоскости, если она перпендикулярна <em>к любой прямой</em>, лежащей в этой плоскости.</p></div><figure class="fig" data-fig="perp_def"><figcaption>a ⊥ α</figcaption></figure></div>
+      <div class="item"><div><span class="tag t-sign">Признак</span><p>Если прямая перпендикулярна к <em>двум пересекающимся прямым</em>, лежащим в плоскости, то она перпендикулярна к этой плоскости.</p></div><figure class="fig" data-fig="sign_perp"><figcaption>a ⊥ m, a ⊥ n ⇒ a ⊥ α</figcaption></figure></div>
+      <div class="item"><div><span class="tag t-prop">Свойство 1</span><p>Если плоскость перпендикулярна одной из двух параллельных прямых, то она <em>перпендикулярна и другой</em>.</p></div><figure class="fig" data-fig="twoperp"><figcaption>a ∥ b, a ⊥ α ⇒ b ⊥ α</figcaption></figure></div>
+      <div class="item"><div><span class="tag t-prop">Свойство 2</span><p>Две прямые, перпендикулярные одной и той же плоскости, <em>параллельны</em>.</p></div><figure class="fig" data-fig="twoperp"><figcaption>a ⊥ α, b ⊥ α ⇒ a ∥ b</figcaption></figure></div>
       <div class="item solo"><div>
         <span class="tag t-def">Словарик</span>
         <dl class="gloss">
@@ -706,13 +708,13 @@ html{overflow-x:clip}
     <div class="sub">Параллельные плоскости</div>
     <div class="items">
       <div class="item"><div><span class="tag t-def">Определение</span><p><b>Параллельные плоскости</b> — плоскости, <em>не имеющие общих точек</em>.</p><p style="margin-top:12px"><span class="tag t-sign">Признак</span></p><p>Если <em>две пересекающиеся прямые</em> одной плоскости соответственно параллельны двум прямым другой плоскости, то эти плоскости параллельны.</p></div><figure class="fig" data-fig="parplanes"></figure></div>
-      <div class="item solo"><div><span class="tag t-prop">Свойство 1</span><p>Если две параллельные плоскости пересечены третьей, то <em>линии их пересечения параллельны</em>.</p></div></div>
-      <div class="item solo"><div><span class="tag t-prop">Свойство 2</span><p>Отрезки параллельных прямых, заключённые между параллельными плоскостями, <em>равны</em>.</p></div></div>
+      <div class="item"><div><span class="tag t-prop">Свойство 1</span><p>Если две параллельные плоскости пересечены третьей, то <em>линии их пересечения параллельны</em>.</p></div><figure class="fig" data-fig="cut_par"><figcaption>α ∥ β ⇒ линии пересечения ∥</figcaption></figure></div>
+      <div class="item"><div><span class="tag t-prop">Свойство 2</span><p>Отрезки параллельных прямых, заключённые между параллельными плоскостями, <em>равны</em>.</p></div><figure class="fig" data-fig="eqseg"><figcaption>AB ∥ CD ⇒ AB = CD</figcaption></figure></div>
     </div>
     <div class="sub">Перпендикулярные плоскости</div>
     <div class="items">
       <div class="item"><div><span class="tag t-def">Определение</span><p><b>Перпендикулярные плоскости</b> — две пересекающиеся плоскости, <em>угол между которыми равен 90°</em>.</p><p style="margin-top:12px"><span class="tag t-sign">Признак</span></p><p>Если одна из двух плоскостей проходит через <em>прямую, перпендикулярную другой плоскости</em>, то такие плоскости перпендикулярны.</p></div><figure class="fig" data-fig="perpplanes"></figure></div>
-      <div class="item solo"><div><span class="tag t-prop">Свойство</span><p>Плоскость, перпендикулярная прямой, по которой пересекаются две данные плоскости, <em>перпендикулярна каждой из этих плоскостей</em>.</p></div></div>
+      <div class="item"><div><span class="tag t-prop">Свойство</span><p>Плоскость, перпендикулярная прямой, по которой пересекаются две данные плоскости, <em>перпендикулярна каждой из этих плоскостей</em>.</p></div><figure class="fig" data-fig="perp3"><figcaption>γ ⊥ c ⇒ γ ⊥ α, γ ⊥ β</figcaption></figure></div>
     </div>
   </article>
   </div>
@@ -937,6 +939,16 @@ const FIG = {
   threeperp: sv(plane('15,125 70,60 250,60 195,125')+L(80,15,80,100)+L(80,15,175,100)+L(80,100,175,100,'ac')+L(205,64,157,121)+`<polyline class="ln thin" points="80,90 90,90 90,100"/><polyline class="ln thin" points="166,100 171.8,93.1 180.8,93.1"/>`+dot(80,15,'A',-20,6)+dot(80,100,'H',-22,12)+dot(175,100,'M',9,14)+T(212,78,'a','lbo')+T(112,82,'α','lbg'),'0 0 260 140'),
   parplanes: sv(plane('20,128 70,96 240,96 190,128')+plane('20,58 70,26 240,26 190,58','pl2')+T(160,122,'α','lbg')+T(160,52,'β','lbg'),'0 0 260 140'),
   perpplanes: sv(plane('20,122 70,86 240,86 190,122')+`<polygon class="pl2" points="60,104 200,104 200,14 60,14"/>`+L(40,104,215,104,'ac')+`<line class="ln thin" x1="130" y1="104" x2="130" y2="44"/><line class="ln thin" x1="130" y1="104" x2="105" y2="122"/><polyline class="ln thin" points="130,95 123,100 123,109"/><circle class="pt" cx="130" cy="104" r="3"/>`+T(165,118,'α','lbg')+T(210,34,'β','lbg'),'0 0 260 140'),
+  perp_lines: sv(L(40,100,220,100)+L(130,14,130,130)+`<polyline class="ln thin" points="130,88 142,88 142,100"/>`+dot(130,100,'')+T(226,106,'a','lbo')+T(138,24,'b','lbo')+T(170,60,'a ⊥ b','lb'),'0 0 260 140'),
+  sign_lp: sv(plane()+L(55,88,195,88)+L(55,22,195,22,'ac')+T(201,28,'a','lbo')+T(178,82,'b','lb')+T(36,104,'α','lbg'),'0 0 260 140'),
+  prop1_lp: sv(plane()+`<polygon class="pl2" points="55,22 195,22 195,88 55,88"/>`+L(55,22,195,22,'ac')+L(55,88,195,88)+T(201,28,'a','lbo')+T(178,82,'b','lb')+T(32,60,'β','lbg')+T(36,104,'α','lbg'),'0 0 260 140'),
+  prop2_lp: sv(plane()+L(70,14,210,14,'ac')+L(50,36,190,36,'ac')+L(55,88,195,88,'ds')+T(215,20,'a','lbo')+T(195,42,'b','lbo')+T(118,80,'или b','lb')+T(36,104,'α','lbg'),'0 0 260 140'),
+  perp_def: sv(plane()+L(60,80,200,80,'thin')+L(102,99,158,61,'thin')+L(130,8,130,80,'ac')+L(130,80,130,110,'ac ds')+L(130,110,130,134,'ac')+`<polyline class="ln thin" points="120,80 120,70 130,70"/>`+dot(130,80,'')+T(136,20,'a','lbo')+T(178,102,'α','lbg'),'0 0 260 140'),
+  sign_perp: sv(plane()+L(60,80,200,80)+L(102,99,158,61)+L(130,8,130,80,'ac')+L(130,80,130,110,'ac ds')+L(130,110,130,134,'ac')+`<polyline class="ln thin" points="120,80 120,70 130,70"/><polyline class="ln thin" points="138.3,74.3 138.3,64.3 130,70"/>`+dot(130,80,'')+T(136,20,'a','lbo')+T(58,74,'m','lb')+T(162,64,'n','lb')+T(178,102,'α','lbg'),'0 0 260 140'),
+  twoperp: sv(plane()+L(95,12,95,80,'ac')+L(95,80,95,110,'ac ds')+L(95,110,95,132,'ac')+L(165,8,165,72,'ac')+L(165,72,165,110,'ac ds')+L(165,110,165,130,'ac')+dot(95,80,'')+dot(165,72,'')+T(101,20,'a','lbo')+T(171,16,'b','lbo')+T(34,104,'α','lbg'),'0 0 260 140'),
+  cut_par: sv(plane('20,128 70,96 240,96 190,128')+plane('20,58 70,26 240,26 190,58')+`<polygon class="pl2" points="55,4 205,4 205,134 55,134" style="fill-opacity:.45"/>`+L(55,42,205,42,'ac')+L(55,112,205,112,'ac')+T(240,122,'α','lbg')+T(240,52,'β','lbg')+T(212,18,'γ','lbg'),'0 0 260 140'),
+  eqseg: sv(plane('20,128 70,96 240,96 190,128')+plane('20,58 70,26 240,26 190,58')+L(90,42,120,112,'ac')+L(160,40,190,110,'ac')+dot(90,42,'A',-18,4)+dot(120,112,'B',8,10)+dot(160,40,'C',8,4)+dot(190,110,'D',-22,12)+T(240,122,'α','lbg')+T(240,52,'β','lbg'),'0 0 260 140'),
+  perp3: sv(plane('15,118 70,74 245,74 190,118')+`<polygon class="pl2" points="130,6 58,26 58,116 130,96"/><polygon class="pl2" points="130,6 212,22 212,80 130,96"/>`+L(130,96,58,116,'ac')+L(130,96,212,80,'ac')+L(130,6,130,96)+L(130,96,130,118,'ds')+L(130,118,130,134)+`<polyline class="ln thin" points="120.4,98.7 120.4,88.7 130,86"/><polyline class="ln thin" points="139.8,94.1 139.8,84.1 130,86"/>`+T(136,18,'c','lb')+T(36,60,'α','lbg')+T(218,40,'β','lbg')+T(150,136,'γ','lbg'),'0 0 260 140'),
   p1: sv(plane('15,125 70,65 250,65 195,125')+L(95,15,95,105)+L(95,15,195,92)+L(95,105,195,92,'ac')+`<polyline class="ln thin" points="95,95 105,93.7 105,103.7"/>`+dot(95,15,'A',-20,6)+dot(95,105,'H',-22,12)+dot(195,92,'M',8,-4)+T(76,64,'6','lbo')+T(150,46,'10','lbo')+T(40,116,'α','lbg'),'0 0 260 140'),
   p2: sv(L(40,125,160,125)+L(160,125,225,82)+L(225,82,105,82,'ds thin')+L(105,82,40,125,'ds thin')+L(40,15,40,125)+L(40,15,160,125)+L(40,15,225,82)+L(40,15,105,82,'ac ds')+`<polyline class="ln thin" points="40,115 48.3,109.5 48.3,119.5"/><polyline class="ln thin" points="98,74.8 108,74.8 115,82"/>`+dot(40,15,'S',-20,6)+dot(40,125,'A',-18,8)+dot(160,125,'B',4,18)+dot(225,82,'C',6,6)+dot(105,82,'D',-4,20)+T(22,76,'4','lbo')+T(96,146,'3','lbo'),'0 0 260 150'),
   p3: sv(plane('15,125 70,65 250,65 195,125')+L(125,12,125,100)+L(125,12,78,112)+L(125,12,218,88)+L(125,100,78,112,'ac')+L(125,100,218,88,'ac')+`<polyline class="ln thin" points="125,90 135,88.7 135,98.7"/>`+dot(125,12,'M',8,4)+dot(125,100,'H',-6,22)+dot(78,112,'A',-18,6)+dot(218,88,'B',6,16)+T(86,56,'10','lbo')+T(178,40,'17','lbo')+T(98,100,'x','lbo')+T(160,114,'x+9','lbo')+T(34,117,'α','lbg'),'0 0 260 140'),
