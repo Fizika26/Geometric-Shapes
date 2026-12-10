@@ -343,7 +343,7 @@ html[data-night] .m3-fb.ok{color:#7FD39C} html[data-night] .m3-fb.bad{color:#FF9
 .tf-btns{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px;margin:22px auto 0}
 .tf-btns .btn{font-size:.85rem;padding:14px}
 .btn.no{background:var(--bad-bg)} .btn.yes{background:var(--ok-bg)}
-.tf-res{max-width:520px;margin:18px auto 0;background:var(--paper);border:2.5px solid var(--ink);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center}
+.tf-res{max-width:520px;margin:18px auto 0;background:var(--paper);border:2.5px solid var(--ink);border-radius:12px;padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr);gap:4px 14px;align-items:center}
 .tf-res svg{width:64px;height:auto;grid-row:span 3}
 .tf-res strong{font-family:var(--display);font-size:1rem}
 .tf-res.ok strong{color:var(--ok)} .tf-res.bad strong{color:var(--bad)}
@@ -1489,7 +1489,7 @@ function renderCard(){
   document.getElementById('fc-mode').textContent = reviewMode ? 'только «повторить»' : 'все карточки';
   document.getElementById('fc-review').textContent = reviewMode ? 'Вся колода' : `Только «повторить» (${again})`;
   const mood = known===CARDS.length ? 'happy' : known>=CARDS.length/2 ? 'open' : 'sleepy';
-  document.getElementById('fc-cat').innerHTML = catSvg(mood) + (known===CARDS.length ? '<p class="done-msg">Всю колоду знаешь!</p>' : '');
+  document.getElementById('fc-cat').innerHTML = (known===CARDS.length ? '<p class="done-msg">Всю колоду знаешь!</p>' : '');
 }
 fc.onclick = ()=> { fc.classList.toggle('flipped'); play('flip'); };
 function markCard(v){ const d=deck(); if(!d.length) return; marks[d[pos]] = v; store.set('stereo-marks', marks); renderYarns(); play(v==='k'?'ok':'flip'); if(!(reviewMode && v==='k')) pos++; renderCard(); }
@@ -1881,7 +1881,7 @@ function tfAnswer(saysTrue){
   if(ok){ T5.score++; addToSet('st-tf', T5.order[T5.i]); play('ok'); } else play('bad');
   tfCard.style.transform=`translateX(${saysTrue?140:-140}%) rotate(${saysTrue?18:-18}deg)`; tfCard.style.opacity='0';
   document.getElementById('tf-btns').hidden=true;
-  tfRes.innerHTML=`<div class="tf-res ${ok?'ok':'bad'}">${catSvg(ok?'happy':'sleepy')}<strong>${ok?'Правильно!':'Не совсем.'} Утверждение ${truth?'верное':'неверное'}.</strong><p><i>${q}</i></p><p>${why}</p><button class="btn primary" id="tf-next">Дальше →</button></div>`;
+  tfRes.innerHTML=`<div class="tf-res ${ok?'ok':'bad'}"><strong>${ok?'Правильно!':'Не совсем.'} Утверждение ${truth?'верное':'неверное'}.</strong><p><i>${q}</i></p><p>${why}</p><button class="btn primary" id="tf-next">Дальше →</button></div>`;
   document.getElementById('tf-next').onclick=()=>{ T5.i++; tfShow(); play('tick'); };
   document.getElementById('tf-next').focus({preventScroll:true});
   tfTop();
@@ -1889,7 +1889,7 @@ function tfAnswer(saysTrue){
 function tfEnd(){
   const n=TF.length, s=T5.score, mood = s>=17?'happy': s>=11?'open':'sleepy';
   document.getElementById('tf-stage').hidden=true; document.getElementById('tf-btns').hidden=true;
-  tfRes.innerHTML=`<div class="tf-res ${s>=11?'ok':'bad'}">${catSvg(mood)}<strong>Верно ${s} из ${n}</strong><p>${s===n?'Идеально! Ни одной ошибки.': s>=17?'Отличный результат.':'Перечитай конспект и попробуй ещё раз.'}</p><button class="btn primary" id="tf-again">Ещё раз</button></div>`;
+  tfRes.innerHTML=`<div class="tf-res ${s>=11?'ok':'bad'}"><strong>Верно ${s} из ${n}</strong><p>${s===n?'Идеально! Ни одной ошибки.': s>=17?'Отличный результат.':'Перечитай конспект и попробуй ещё раз.'}</p><button class="btn primary" id="tf-again">Ещё раз</button></div>`;
   document.getElementById('tf-again').onclick=()=>{ tfNew(); play('tick'); };
   play(s>=17?'win':'flip'); tfTop();
 }
